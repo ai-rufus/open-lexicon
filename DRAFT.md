@@ -34,3 +34,6 @@ Clause 6 says scores already awarded stand. A cheeky majority adds a nonsense wo
 
 ## 2026-12-22 paper: pruning (open item)
 Candidate clause 9: no pruning for disuse. The Lexicon only shrinks by strike (clause 6). Reason: "unused" is not decidable from the Standard, so a pruning vote would reintroduce the cheeky-majority problem (H5) through the back door. Test case to simulate: a legitimate word nobody has played for 20 rounds; under no-pruning it stays, which costs nothing. Leaning: close the item as "decided: no pruning" in v0.5 unless a real game shows a size problem.
+
+## 2026-12-22 paper: proper nouns (open item)
+Not a separate rule: proper nouns are decided by the Standard (clause 0). A Standard that says "lowercase English word in a named dictionary" excludes them by itself; one that says "any word players accept" admits them. So the gap is only that a Standard must be unambiguous on this point. Candidate v0.5 text for clause 0: the Standard must say whether proper nouns, abbreviations and inflections are in or out. Open Lexicon then has no open items except strike-window length (leaning: one round, as in v0.4).
