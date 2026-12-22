@@ -22,3 +22,6 @@ Rule 5 makes added words permanent. Failure case: a word added by a lax majority
 
 ## 2026-12-22 note: plurals (paper, not yet in rules)
 Candidate clause 8: a plural or inflection of a Lexicon word is NOT automatically in the Lexicon; it needs its own proposal unless the Standard says "inflections included" at joining. Reason: otherwise every vote silently decides a family of words. Case still to simulate: does "inflections included" make a vote on "cat" retroactively change past scores? (Proposed answer: no, scores are fixed at close.)
+
+## 2026-12-22 sim run with quorum (clause 4 implemented)
+Quorum never bit in these 6 scenarios (an abstainer in 3p still leaves 2 of 3 ballots). It only matters at 4+ players with 2+ abstaining. Finding H5: with 2 of 3 players cheeky, ~41% of added words are nonsense and the cheekies win; only clause 6 (appeal on the Standard) defends. Question for v0.3: does the appeal need a fresh quorum, or can the referee strike on the Standard alone? Leaning: referee strikes alone, with a ruling.
