@@ -28,3 +28,6 @@ Quorum never bit in these 6 scenarios (an abstainer in 3p still leaves 2 of 3 ba
 
 ## 2026-12-22 paper check of v0.3: gap H6
 Clause 6 says scores already awarded stand. A cheeky majority adds a nonsense word, scores its length in that round, and is struck only afterwards. Each nonsense word is worth one round of points to everyone who played it, so striking cuts the flood but not the profit. Candidate fix for v0.4: a proposed word's score is held until the strike window (one round) closes; if struck, held scores void. Costs: scores lag a round. Not yet simulated.
+
+## H6 sim result (node sim.js hold; assumes the referee strikes every nonsense word)
+3p, 1 strict vs 2 cheeky: without hold, honest player wins 0/2000 (cheeky 1004/1093). With held scores, honest wins 2000/2000. Cost: 574 of 2000 games had a round where nobody scored ("zero" 4 -> 574) because the only scoring words were held. Other setups unchanged. Caveat: the sim's referee is perfect; a real referee's strike is a judgement call and can be argued. v0.4 should adopt the hold and say how long the window is.

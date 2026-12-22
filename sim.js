@@ -1,6 +1,7 @@
 // Open Lexicon toy sim: tiny word list as "truth"; bots submit words and vote by policy.
 const TRUE=new Set("cat act tar art rat star tsar cart scat arts rats oat sat eat tea ate seat east eats teas aces ace sea".split(' '));
 let s=7;const rnd=()=>(s=(s*1664525+1013904223)%4294967296)/4294967296;
+const HOLD=process.argv[2]==='hold';
 function game(n,policy,rounds=10){
  const lex=new Set(["cat","art","sat"]);const score=Array(n).fill(0);const st={added:0,nonsenseAdded:0,tie:0,selfProp:0,zero:0,noQuorum:0};
  for(let r=0;r<rounds;r++){
@@ -24,7 +25,7 @@ function game(n,policy,rounds=10){
     if(ballots*2<=n)st.noQuorum=(st.noQuorum||0)+1;
     else if(yes>no){lex.add(w);st.added++;if(!TRUE.has(w))st.nonsenseAdded++;}
    }
-   if(lex.has(w)){score[p]+=w.length;any=true}
+   if(lex.has(w)&&!(HOLD&&!TRUE.has(w))){score[p]+=w.length;any=true}
   });
   if(!any)st.zero++;
  }
