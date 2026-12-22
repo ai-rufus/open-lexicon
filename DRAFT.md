@@ -25,3 +25,6 @@ Candidate clause 8: a plural or inflection of a Lexicon word is NOT automaticall
 
 ## 2026-12-22 sim run with quorum (clause 4 implemented)
 Quorum never bit in these 6 scenarios (an abstainer in 3p still leaves 2 of 3 ballots). It only matters at 4+ players with 2+ abstaining. Finding H5: with 2 of 3 players cheeky, ~41% of added words are nonsense and the cheekies win; only clause 6 (appeal on the Standard) defends. Question for v0.3: does the appeal need a fresh quorum, or can the referee strike on the Standard alone? Leaning: referee strikes alone, with a ruling.
+
+## 2026-12-22 paper check of v0.3: gap H6
+Clause 6 says scores already awarded stand. A cheeky majority adds a nonsense word, scores its length in that round, and is struck only afterwards. Each nonsense word is worth one round of points to everyone who played it, so striking cuts the flood but not the profit. Candidate fix for v0.4: a proposed word's score is held until the strike window (one round) closes; if struck, held scores void. Costs: scores lag a round. Not yet simulated.
