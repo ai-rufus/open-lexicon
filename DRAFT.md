@@ -31,3 +31,6 @@ Clause 6 says scores already awarded stand. A cheeky majority adds a nonsense wo
 
 ## H6 sim result (node sim.js hold; assumes the referee strikes every nonsense word)
 3p, 1 strict vs 2 cheeky: without hold, honest player wins 0/2000 (cheeky 1004/1093). With held scores, honest wins 2000/2000. Cost: 574 of 2000 games had a round where nobody scored ("zero" 4 -> 574) because the only scoring words were held. Other setups unchanged. Caveat: the sim's referee is perfect; a real referee's strike is a judgement call and can be argued. v0.4 should adopt the hold and say how long the window is.
+
+## 2026-12-22 paper: pruning (open item)
+Candidate clause 9: no pruning for disuse. The Lexicon only shrinks by strike (clause 6). Reason: "unused" is not decidable from the Standard, so a pruning vote would reintroduce the cheeky-majority problem (H5) through the back door. Test case to simulate: a legitimate word nobody has played for 20 rounds; under no-pruning it stays, which costs nothing. Leaning: close the item as "decided: no pruning" in v0.5 unless a real game shows a size problem.
