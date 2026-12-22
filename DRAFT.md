@@ -37,3 +37,7 @@ Candidate clause 9: no pruning for disuse. The Lexicon only shrinks by strike (c
 
 ## 2026-12-22 paper: proper nouns (open item)
 Not a separate rule: proper nouns are decided by the Standard (clause 0). A Standard that says "lowercase English word in a named dictionary" excludes them by itself; one that says "any word players accept" admits them. So the gap is only that a Standard must be unambiguous on this point. Candidate v0.5 text for clause 0: the Standard must say whether proper nouns, abbreviations and inflections are in or out. Open Lexicon then has no open items except strike-window length (leaning: one round, as in v0.4).
+
+## Strike-window sim (window.js): 1 honest vs 2 cheeky, referee catches each held nonsense word with prob q per look; W = number of looks before payment (v0.4's "end of next round" is W=2)
+Honest win rate /2000: q=1: 1995/1990/1980 (W=1/2/3). q=.9: 1509/1936/1964. q=.5: 29/440/946. q=.2: 0/0/10. Zero-score rounds per 12: W=1 0, W=2 ~2.2 (q=.9), W=3 ~2.7.
+Finding H7: the hold only helps if the referee is reliable. With a referee who catches 90% of nonsense per look, W=2 is clearly better than W=1 (1936 vs 1509); W=3 adds little (+28) and costs ~0.5 more dead rounds. With q<=.5 no window length rescues the honest player: the real defence is a referee (or a Standard) that makes nonsense obvious, not a longer wait. v0.5: keep the window at "end of next round" (W=2); say in clause 0 that the Standard must be checkable by the referee in one look.
